@@ -60,3 +60,4 @@
 # WxData Wednesdays Notebooks
 
 1) [Example 1: Download and plot the latest GFS 0.25x0.25 forecast for 500mb Geopotential Height, Absolute Vorticity and Wind](https://github.com/edrewitz/WxData-Jupyter-Lab/blob/main/WxData%20Wednesdays/Example_1.ipynb)
+2) [Example 2: Creating a super-ensemble for 500mb geopotential height consisting of the GFS, GEFS, AIGEFS, AIGFS, ECMWF IFS, ECMWF AIFS, ECMWF IFS Ensemble, GDPS and GEPS and create polar stereographic northern hemispheric plots of the super-ensemble mean and a 6-day time mean of the ensemble mean](https://github.com/edrewitz/WxData-Jupyter-Lab/blob/main/WxData%20Wednesdays/Example_2.ipynb)
